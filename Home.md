@@ -19,5 +19,6 @@ Now, go to the downloads list below and download and install a desired version.
 ## Downloads
 See [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-converter/devel/RELEASE.txt) for the full revision history.
 
+* [Scrapbook X File Converter 1.0.2](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.2.xpi)
 * [Scrapbook X File Converter 1.0.1](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.1.xpi)
 * [Scrapbook X File Converter 1.0.0](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.0.xpi)
