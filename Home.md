@@ -14,18 +14,6 @@ However, there are currently some limitations, such as:
 ## Installation
 This addon must work with ScrapBook installed. Make sure you have a compatible ScrapBook version installed on your Firefox first.
 
-Now, go to the downloads list below and download and install a desired version.
+Now, go to the [Firefox Addon](https://addons.mozilla.org/firefox/addon/scrapbookx-converter/) page and install a desired version.
 
-## Downloads
-See [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-converter/devel/RELEASE.txt) for the full revision history.
-
-* [Scrapbook X File Converter 1.0.9](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.9.xpi)
-* [Scrapbook X File Converter 1.0.8](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.8.xpi)
-* [Scrapbook X File Converter 1.0.7](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.7.xpi)
-* [Scrapbook X File Converter 1.0.6](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.6.xpi)
-* [Scrapbook X File Converter 1.0.5](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.5.xpi)
-* [Scrapbook X File Converter 1.0.4](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.4.xpi)
-* [Scrapbook X File Converter 1.0.3](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.3.xpi)
-* [Scrapbook X File Converter 1.0.2](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.2.xpi)
-* [Scrapbook X File Converter 1.0.1](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.1.xpi)
-* [Scrapbook X File Converter 1.0.0](http://github.com/danny0838/firefox-scrapbook-converter/wiki/files/firefox-scrapbookx-converter-1.0.0.xpi)
+The full revision history is available [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-converter/devel/RELEASE.txt).
