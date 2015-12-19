@@ -16,4 +16,4 @@ This addon must work with ScrapBook installed. Make sure you have a compatible S
 
 Now, go to the [Firefox Addon](https://addons.mozilla.org/firefox/addon/scrapbookx-converter/) page and install a desired version.
 
-The full revision history is available [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-converter/devel/RELEASE.txt).
+The full revision history is available [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-converter/master/RELEASE.txt).
